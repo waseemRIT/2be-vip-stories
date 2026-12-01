@@ -1,12 +1,14 @@
 # 2Be.vip — Story Series
 
-Ready-to-post story episodes: Sami Family (felt), Youssef Mistake Fixes (stick figures), Hamada (shadow puppet) and Haj Idrees (marionette).
+Ready-to-post story episodes: Sami Family (felt), Sami Family Premium (3D), Youssef Mistake Fixes (stick figures), Hamada (shadow puppet), Haj Idrees (marionette) and Woven Stories.
 
 | Series | Posts |
 |---|---|
-| [Haj Idrees Marionette](<Haj Idrees Marionette/>) | 10 |
+| [Haj Idrees Marionette](<Haj Idrees Marionette/>) | 20 |
 | [Hamada Shadow Puppet](<Hamada Shadow Puppet/>) | 20 |
 | [Sami Family](<Sami Family/>) | 30 |
+| [Sami Family Premium](<Sami Family Premium/>) | 2 |
+| [Woven Stories](<Woven Stories/>) | 1 |
 | [Youssef Mistake Fixes](<Youssef Mistake Fixes/>) | 10 |
 
 ## How to use
