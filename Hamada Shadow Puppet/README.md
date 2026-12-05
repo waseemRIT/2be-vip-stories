@@ -8,7 +8,7 @@ Short emotional shadow-puppet stories about Hamada, told by an Egyptian narrator
 
 </div>
 
-← [All story series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Story Series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
 **20 posts.**
 

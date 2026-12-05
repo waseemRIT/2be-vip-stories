@@ -8,7 +8,7 @@ Ink-on-silk woven-thread animation: an idea told as threads weaving on a loom.
 
 </div>
 
-← [All story series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Story Series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
 **1 posts.**
 

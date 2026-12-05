@@ -8,7 +8,7 @@ Premium 3D family episodes (Gulf Arabic).
 
 </div>
 
-← [All story series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Story Series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
 **2 posts.**
 

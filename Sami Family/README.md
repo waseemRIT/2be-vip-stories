@@ -8,7 +8,7 @@ Felt-animation family stories (Gulf Arabic) about everyday moments where English
 
 </div>
 
-← [All story series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Story Series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
 **30 posts.**
 

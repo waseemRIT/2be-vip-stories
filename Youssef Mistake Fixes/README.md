@@ -8,7 +8,7 @@ Stick-figure family scenes (Egyptian Arabic): one common English mistake, said w
 
 </div>
 
-← [All story series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Story Series](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
 **10 posts.**
 
