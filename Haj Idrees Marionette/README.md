@@ -16,6 +16,7 @@ Marionette comedy-drama stories (Moroccan Darija) about Haj Idrees and the Engli
 1. Click a post below to open its folder.
 2. Download the **video** (`.mp4`): click it, then the **Download** button (top right).
 3. Copy the ready-made **`caption.txt`** and paste it as the post caption.
+   If there is also a `caption_IG_YT.txt`, use that one on Instagram and `caption.txt` on TikTok.
 
 <table>
 <tr><td align="center" valign="top" width="25%"><a href="EP01%20The%20Old%20Medina/"><img src="EP01%20The%20Old%20Medina/cover.jpg" width="150"><br><sub>EP01 The Old Medina</sub></a></td><td align="center" valign="top" width="25%"><a href="EP02%20The%20Wrong%20Turn/"><img src="EP02%20The%20Wrong%20Turn/cover.jpg" width="150"><br><sub>EP02 The Wrong Turn</sub></a></td><td align="center" valign="top" width="25%"><a href="EP03%20The%20Rainy%20Week/"><img src="EP03%20The%20Rainy%20Week/cover.jpg" width="150"><br><sub>EP03 The Rainy Week</sub></a></td><td align="center" valign="top" width="25%"><a href="EP04%20The%20Passport/"><img src="EP04%20The%20Passport/cover.jpg" width="150"><br><sub>EP04 The Passport</sub></a></td></tr>

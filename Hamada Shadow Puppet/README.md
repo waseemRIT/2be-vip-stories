@@ -17,6 +17,8 @@ Short emotional shadow-puppet stories about Hamada, told by an Egyptian narrator
 2. Download the **video** (`.mp4`): click it, then the **Download** button (top right).
 3. Copy the ready-made **`caption.txt`** and paste it as the post caption.
 
+No ready caption yet: EP19 The Sea Trip, EP20 The Pharmacy.
+
 <table>
 <tr><td align="center" valign="top" width="25%"><a href="EP01%20The%20Ring/"><img src="EP01%20The%20Ring/cover.jpg" width="150"><br><sub>EP01 The Ring</sub></a></td><td align="center" valign="top" width="25%"><a href="EP02%20The%20Torn%20Shoes/"><img src="EP02%20The%20Torn%20Shoes/cover.jpg" width="150"><br><sub>EP02 The Torn Shoes</sub></a></td><td align="center" valign="top" width="25%"><a href="EP03%20The%20Bus%20Fare/"><img src="EP03%20The%20Bus%20Fare/cover.jpg" width="150"><br><sub>EP03 The Bus Fare</sub></a></td><td align="center" valign="top" width="25%"><a href="EP04%20The%20Contract/"><img src="EP04%20The%20Contract/cover.jpg" width="150"><br><sub>EP04 The Contract</sub></a></td></tr>
 <tr><td align="center" valign="top" width="25%"><a href="EP05%20The%20Hospital%20Form/"><img src="EP05%20The%20Hospital%20Form/cover.jpg" width="150"><br><sub>EP05 The Hospital Form</sub></a></td><td align="center" valign="top" width="25%"><a href="EP06%20The%20Homework/"><img src="EP06%20The%20Homework/cover.jpg" width="150"><br><sub>EP06 The Homework</sub></a></td><td align="center" valign="top" width="25%"><a href="EP07%20The%20Broken%20Motorbike/"><img src="EP07%20The%20Broken%20Motorbike/cover.jpg" width="150"><br><sub>EP07 The Broken Motorbike</sub></a></td><td align="center" valign="top" width="25%"><a href="EP08%20The%20Taxi/"><img src="EP08%20The%20Taxi/cover.jpg" width="150"><br><sub>EP08 The Taxi</sub></a></td></tr>
